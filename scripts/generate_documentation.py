@@ -35,7 +35,9 @@ doc = SimpleDocTemplate(output_pdf, pagesize=A4,
 story = []
 
 # Title
-story.append(Paragraph('Capstone Project: Titanic Predictive Analytics Pipeline', styles['CenteredTitle']))
+story.append(Paragraph('Predictive Analytics: Titanic Pipeline', styles['CenteredTitle']))
+story.append(Spacer(1, 12))
+story.append(Paragraph('<b>GitHub:</b> https://github.com/swapnil-mishra/Titantic-PredictiveAnalytics', styles['Normal']))
 story.append(Spacer(1, 12))
 
 # User info

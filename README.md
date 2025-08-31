@@ -2,6 +2,8 @@
 
 Author: Swapnil Mishra
 
+GitHub: https://github.com/swapnil-mishra/Titantic-PredictiveAnalytics
+
 This project builds an end-to-end predictive analytics pipeline using scikit-learn to predict survival on the Titanic dataset.
 
 Files
