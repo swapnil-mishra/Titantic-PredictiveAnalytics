@@ -1,0 +1,8 @@
+Dataset URL: https://www.kaggle.com/datasets/yasserh/titanic-dataset
+Numeric features: ['Pclass', 'Age', 'SibSp', 'Parch', 'Fare', 'FamilySize']
+Categorical features: ['Sex', 'Embarked', 'Title']
+Best params: {'classifier__max_depth': 5, 'classifier__n_estimators': 100}
+Best CV score: 0.8216881709839455
+Test Accuracy: 0.8379888268156425
+Confusion Matrix: [[99, 11], [18, 51]]
+ROC AUC: 0.8594202898550725
